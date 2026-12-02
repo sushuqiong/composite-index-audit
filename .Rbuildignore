@@ -4,3 +4,6 @@
 ^\.github$
 ^\.zenodo\.json$
 ^CITATION\.cff$
+^LICENSE\.md$
+^MANIFEST\.sha256$
+^analysis($|/)

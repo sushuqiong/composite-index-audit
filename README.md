@@ -1,8 +1,10 @@
 # composite-index-audit
 
-R package **CompositeIndexAudit** (version 0.40.0): pre-fitting
+R package **CompositeIndexAudit** (version 1.0.0): pre-fitting
 algebraic classification of composite indices entered alongside their own
 components in a regression model.
+
+Version 1.0.0 is the publication release of the CMPB submission. Its computational code is unchanged from 0.40.0, the version used for all analyses in the manuscript (Zenodo DOI 10.5281/zenodo.24460624); only release metadata, the CI workflow and `.Rbuildignore` entries differ.
 
 Many composite indices (TyG, HOMA-IR, LAP, CVAI, NLR, SII, GLM7, ...) are
 built from the same variables that enter the fitted model. Whether the index
@@ -73,12 +75,17 @@ coefficient mismatch. The analysis drivers also provide a common-domain alias/QR
 comparison, a covariance-referenced CVAI decomposition and survey-weighted
 threshold/net-benefit sensitivity analyses.
 
-Version 0.39.0 is publicly archived at DOI 10.5281/zenodo.24330271; the DOI
-10.5281/zenodo.24217746 applies only to archived version 0.36.0. Do not assign
-either DOI to the 0.40.0 source, which is supplied with this submission: its own
-archive DOI is created only when the 0.40.0 release is publicly archived and is
-not inferred here. Validation claims are limited to the logs produced from the
-final 0.40.0 source archive (build log, 49 test blocks and 447 expectations).
+Version 0.40.0 is publicly archived at DOI 10.5281/zenodo.24460624,
+corresponding to GitHub release v0.40.0; concept DOI 10.5281/zenodo.24217745
+resolves to the latest archived version. Version 0.39.0 remains archived at DOI
+10.5281/zenodo.24330271, and DOI 10.5281/zenodo.24217746 applies only to version
+0.36.0. The final 0.40.0 source passed the deterministic harness (49 test blocks,
+447 expectations, zero failures) and returned `Status: OK` under
+`R CMD check --no-manual` with R 4.5.3. PDF-manual rendering, `--as-cran` and
+hosted CI were not performed. The submission attachment additionally contains
+the installable source package and submission-verification records; compared
+same-named source files are equivalent to the public archive after platform
+line-ending normalisation.
 
 ## Layout
 

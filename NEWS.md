@@ -1,3 +1,22 @@
+# CompositeIndexAudit 1.0.0
+
+Publication release accompanying the CMPB submission (2026-12-02).
+
+* The computational code (`R/`, `tests/`, `inst/`, `man/`) is unchanged from
+  0.40.0, the version used for every analysis reported in the manuscript and
+  archived at DOI 10.5281/zenodo.24460624. All recorded outputs, benchmarks
+  and the sessionInfo supplied with the submission refer to 0.40.0.
+* Added `.github/workflows/r-cmd-check.yml`: hosted `R CMD check --as-cran`
+  on ubuntu-latest, windows-latest and macos-latest via r-lib/actions.
+* Added `.Rbuildignore` entries for `LICENSE.md`, `MANIFEST.sha256` and
+  `analysis/` so `--as-cran` no longer reports them as non-standard top-level
+  files. These files remain in the public repository and in Additional file 1.
+* `DESCRIPTION`, `CITATION.cff`, `.zenodo.json`, `README.md` and
+  `MANIFEST.sha256` were updated to version 1.0.0.
+* A version-specific Zenodo DOI for 1.0.0 is assigned by the repository
+  integration only when the public Release is archived; it is not inferred
+  here. The 0.40.0 version DOI remains the identifier of the analysed source.
+
 # CompositeIndexAudit 0.40.0
 
 ## Interface contract: a declared base is now required for certification
